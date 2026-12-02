@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-02 09:28:32",
+  "updatedAt": "2026-12-03 07:07:37",
   "snapshot": {
-    "checkedAt": "2026-12-02 09:28:32",
+    "checkedAt": "2026-12-03 07:07:37",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -20,6 +20,7 @@
       "Europe => https://www.chromehearts.com/#",
       "GENERAL => https://www.chromehearts.com/general.html",
       "Hangzhou => https://www.chromehearts.com/#",
+      "Hat => https://www.chromehearts.com/hat",
       "Hong Kong => https://www.chromehearts.com/#",
       "INTIMATES => https://www.chromehearts.com/intimates",
       "Japan => https://www.chromehearts.com/#",
@@ -45,6 +46,7 @@
       "×",
       "Baccarat",
       "BOXERS & LEGGINGS",
+      "Hat",
       "INTIMATES",
       "LOGIN",
       "Scents",
@@ -58,22 +60,22 @@
     "importantText": [
       "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
     ],
-    "htmlHash": "1020d5726846f7b82d6e02014b7664a727c504e25563c5f383fbbec06b97306c",
-    "screenshotHash": "074b956935e3b1349e8718707d48eedc4f53895d677f2adf9b7bd18c787146b9",
-    "aggregateHash": "cea27666402c225fc7ee6327387a4253abdf77736c20800eb06e2bb9d64ea6cc"
+    "htmlHash": "d79851eaad17757c87457399d864a26d9ed0e66e89e1ea0fe99a06d8b8c52e07",
+    "screenshotHash": "68e3afaf66c929fed9e682ce310a75d259567bce0fc1955d5757ade600fa21d7",
+    "aggregateHash": "e09aaea8233b24e8c42beb50ec275872b2e9e56de6a104a9f6d0791c1540c48f"
   },
   "lastDiff": {
     "hasChanged": true,
     "reason": "CHANGED",
-    "addedLinks": [],
+    "addedLinks": [
+      "Hat => https://www.chromehearts.com/hat"
+    ],
     "removedLinks": [],
-    "addedImages": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7e1facc6/images/y-all-are-welcome@2x.png"
+    "addedImages": [],
+    "removedImages": [],
+    "addedButtons": [
+      "Hat"
     ],
-    "removedImages": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dwa066c5eb/images/y-all-are-welcome@2x.png"
-    ],
-    "addedButtons": [],
     "removedButtons": [],
     "addedHeadings": [],
     "removedHeadings": [],
@@ -81,7 +83,7 @@
     "removedImportantText": [],
     "htmlChanged": true,
     "screenshotChanged": true,
-    "summary": "images +1/-1 / html changed / screenshot changed"
+    "summary": "links +1/-0 / buttons +1/-0 / html changed / screenshot changed"
   },
-  "lastNotificationAt": "2026-12-02 09:28:32"
+  "lastNotificationAt": "2026-12-03 07:07:37"
 }
