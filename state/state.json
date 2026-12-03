@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-03 07:07:37",
+  "updatedAt": "2026-12-04 06:51:50",
   "snapshot": {
-    "checkedAt": "2026-12-03 07:07:37",
+    "checkedAt": "2026-12-04 06:51:50",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -20,7 +20,6 @@
       "Europe => https://www.chromehearts.com/#",
       "GENERAL => https://www.chromehearts.com/general.html",
       "Hangzhou => https://www.chromehearts.com/#",
-      "Hat => https://www.chromehearts.com/hat",
       "Hong Kong => https://www.chromehearts.com/#",
       "INTIMATES => https://www.chromehearts.com/intimates",
       "Japan => https://www.chromehearts.com/#",
@@ -46,7 +45,6 @@
       "×",
       "Baccarat",
       "BOXERS & LEGGINGS",
-      "Hat",
       "INTIMATES",
       "LOGIN",
       "Scents",
@@ -60,30 +58,30 @@
     "importantText": [
       "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
     ],
-    "htmlHash": "d79851eaad17757c87457399d864a26d9ed0e66e89e1ea0fe99a06d8b8c52e07",
-    "screenshotHash": "68e3afaf66c929fed9e682ce310a75d259567bce0fc1955d5757ade600fa21d7",
-    "aggregateHash": "e09aaea8233b24e8c42beb50ec275872b2e9e56de6a104a9f6d0791c1540c48f"
+    "htmlHash": "afe5d08d08a834d2c3dadce399c8171e723f47e360b9c08be03e6f6893e09960",
+    "screenshotHash": "074b956935e3b1349e8718707d48eedc4f53895d677f2adf9b7bd18c787146b9",
+    "aggregateHash": "e288a623eee13389d82750fb70650d273af05951946dc748ed1b28005294f0e5"
   },
   "lastDiff": {
     "hasChanged": true,
     "reason": "CHANGED",
-    "addedLinks": [
+    "addedLinks": [],
+    "removedLinks": [
       "Hat => https://www.chromehearts.com/hat"
     ],
-    "removedLinks": [],
     "addedImages": [],
     "removedImages": [],
-    "addedButtons": [
+    "addedButtons": [],
+    "removedButtons": [
       "Hat"
     ],
-    "removedButtons": [],
     "addedHeadings": [],
     "removedHeadings": [],
     "addedImportantText": [],
     "removedImportantText": [],
     "htmlChanged": true,
     "screenshotChanged": true,
-    "summary": "links +1/-0 / buttons +1/-0 / html changed / screenshot changed"
+    "summary": "links +0/-1 / buttons +0/-1 / html changed / screenshot changed"
   },
-  "lastNotificationAt": "2026-12-03 07:07:37"
+  "lastNotificationAt": "2026-12-04 06:51:50"
 }
