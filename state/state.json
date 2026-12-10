@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-10 06:47:49",
+  "updatedAt": "2026-12-10 19:00:51",
   "snapshot": {
-    "checkedAt": "2026-12-10 06:47:49",
+    "checkedAt": "2026-12-10 19:00:51",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -63,25 +63,21 @@
     "aggregateHash": "19ee0089d11d5edb4e7054ee77b68d290973d13740151cc8122b8ea4f788887c"
   },
   "lastDiff": {
-    "hasChanged": true,
-    "reason": "CHANGED",
+    "hasChanged": false,
+    "reason": "NO_CHANGE",
     "addedLinks": [],
     "removedLinks": [],
-    "addedImages": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw64df777f/images/y-all-are-welcome@2x.png"
-    ],
-    "removedImages": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7e1facc6/images/y-all-are-welcome@2x.png"
-    ],
+    "addedImages": [],
+    "removedImages": [],
     "addedButtons": [],
     "removedButtons": [],
     "addedHeadings": [],
     "removedHeadings": [],
     "addedImportantText": [],
     "removedImportantText": [],
-    "htmlChanged": true,
+    "htmlChanged": false,
     "screenshotChanged": false,
-    "summary": "images +1/-1 / html changed"
+    "summary": "No change."
   },
   "lastNotificationAt": "2026-12-10 06:47:49"
 }
