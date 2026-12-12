@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-12 06:30:31",
+  "updatedAt": "2026-12-12 20:32:25",
   "snapshot": {
-    "checkedAt": "2026-12-12 06:30:31",
+    "checkedAt": "2026-12-12 20:32:25",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -39,7 +39,7 @@
       "Underwear => javascript:void(0);"
     ],
     "images": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw64df777f/images/y-all-are-welcome@2x.png"
+      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7c5bee6e/images/y-all-are-welcome@2x.png"
     ],
     "buttons": [
       "×",
@@ -58,17 +58,21 @@
     "importantText": [
       "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
     ],
-    "htmlHash": "dc16d3aae98276b51943c8cf68b01edac48143bdada845cc7828979bfb253518",
-    "screenshotHash": "074b956935e3b1349e8718707d48eedc4f53895d677f2adf9b7bd18c787146b9",
-    "aggregateHash": "bc657a17b3b773e355a1418cd7a3c32c194055202c42a5deb73df661d1b85a86"
+    "htmlHash": "37d47fb74738188d69da34081d7aba963f4703f1410a8059dc088f2d7008f53f",
+    "screenshotHash": "68e3afaf66c929fed9e682ce310a75d259567bce0fc1955d5757ade600fa21d7",
+    "aggregateHash": "f4cbfcc8eb3d7b9f1c36d958c9f9895817d36cb8b54936ad75494bff6ebd7436"
   },
   "lastDiff": {
     "hasChanged": true,
     "reason": "CHANGED",
     "addedLinks": [],
     "removedLinks": [],
-    "addedImages": [],
-    "removedImages": [],
+    "addedImages": [
+      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7c5bee6e/images/y-all-are-welcome@2x.png"
+    ],
+    "removedImages": [
+      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw64df777f/images/y-all-are-welcome@2x.png"
+    ],
     "addedButtons": [],
     "removedButtons": [],
     "addedHeadings": [],
@@ -77,7 +81,7 @@
     "removedImportantText": [],
     "htmlChanged": true,
     "screenshotChanged": true,
-    "summary": "html changed / screenshot changed"
+    "summary": "images +1/-1 / html changed / screenshot changed"
   },
-  "lastNotificationAt": "2026-12-12 06:30:31"
+  "lastNotificationAt": "2026-12-12 20:32:25"
 }
