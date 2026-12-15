@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-14 17:19:11",
+  "updatedAt": "2026-12-15 14:43:54",
   "snapshot": {
-    "checkedAt": "2026-12-14 17:19:11",
+    "checkedAt": "2026-12-15 14:43:54",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -30,6 +30,7 @@
       "PRIVACY => https://www.chromehearts.com/privacy.html",
       "Scents => https://www.chromehearts.com/scents",
       "Shop => javascript:void(0);",
+      "Silichrome => https://www.chromehearts.com/silichrome",
       "Skip to footer content => https://www.chromehearts.com/#footercontent",
       "Skip to main content => https://www.chromehearts.com/#maincontent",
       "Socks => https://www.chromehearts.com/socks",
@@ -39,7 +40,7 @@
       "Underwear => javascript:void(0);"
     ],
     "images": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7c5bee6e/images/y-all-are-welcome@2x.png"
+      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw465febba/images/y-all-are-welcome@2x.png"
     ],
     "buttons": [
       "×",
@@ -49,6 +50,7 @@
       "LOGIN",
       "Scents",
       "Shop",
+      "Silichrome",
       "Socks",
       "Underwear"
     ],
@@ -58,26 +60,34 @@
     "importantText": [
       "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
     ],
-    "htmlHash": "a9881c18906af1599112d21f3ecd2733167fc10b521b074c0a0084a50ac2652a",
+    "htmlHash": "23cbf5b95c8c4680dd125fc5efa9d74a9e71707a936fc965bc3521bf6fad0226",
     "screenshotHash": "68e3afaf66c929fed9e682ce310a75d259567bce0fc1955d5757ade600fa21d7",
-    "aggregateHash": "ac5919823c8f1aa8703490f5f90f4fa406c14485b76fd5c550beb2349c3b9cd4"
+    "aggregateHash": "9013d209c677219f4a0c25786f67b90854c1de6536ad30a3af6c5bf41e06ba2f"
   },
   "lastDiff": {
-    "hasChanged": false,
-    "reason": "NO_CHANGE",
-    "addedLinks": [],
+    "hasChanged": true,
+    "reason": "CHANGED",
+    "addedLinks": [
+      "Silichrome => https://www.chromehearts.com/silichrome"
+    ],
     "removedLinks": [],
-    "addedImages": [],
-    "removedImages": [],
-    "addedButtons": [],
+    "addedImages": [
+      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw465febba/images/y-all-are-welcome@2x.png"
+    ],
+    "removedImages": [
+      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7c5bee6e/images/y-all-are-welcome@2x.png"
+    ],
+    "addedButtons": [
+      "Silichrome"
+    ],
     "removedButtons": [],
     "addedHeadings": [],
     "removedHeadings": [],
     "addedImportantText": [],
     "removedImportantText": [],
-    "htmlChanged": false,
+    "htmlChanged": true,
     "screenshotChanged": false,
-    "summary": "No change."
+    "summary": "links +1/-0 / images +1/-1 / buttons +1/-0 / html changed"
   },
-  "lastNotificationAt": "2026-12-14 03:32:36"
+  "lastNotificationAt": "2026-12-15 14:43:54"
 }
