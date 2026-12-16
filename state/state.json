@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-16 10:37:18",
+  "updatedAt": "2026-12-16 21:55:13",
   "snapshot": {
-    "checkedAt": "2026-12-16 10:37:18",
+    "checkedAt": "2026-12-16 21:55:13",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -63,29 +63,21 @@
     "aggregateHash": "3bc4aaec1b77db08cb207a4b0fbf203c5b3718eaeb0a9f0f295b52e98d41eab0"
   },
   "lastDiff": {
-    "hasChanged": true,
-    "reason": "CHANGED",
+    "hasChanged": false,
+    "reason": "NO_CHANGE",
     "addedLinks": [],
-    "removedLinks": [
-      "Silichrome => https://www.chromehearts.com/silichrome"
-    ],
-    "addedImages": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw7c5bee6e/images/y-all-are-welcome@2x.png"
-    ],
-    "removedImages": [
-      "https://www.chromehearts.com/on/demandware.static/Sites-ChromeHearts-Site/-/default/dw465febba/images/y-all-are-welcome@2x.png"
-    ],
+    "removedLinks": [],
+    "addedImages": [],
+    "removedImages": [],
     "addedButtons": [],
-    "removedButtons": [
-      "Silichrome"
-    ],
+    "removedButtons": [],
     "addedHeadings": [],
     "removedHeadings": [],
     "addedImportantText": [],
     "removedImportantText": [],
-    "htmlChanged": true,
-    "screenshotChanged": true,
-    "summary": "links +0/-1 / images +1/-1 / buttons +0/-1 / html changed / screenshot changed"
+    "htmlChanged": false,
+    "screenshotChanged": false,
+    "summary": "No change."
   },
   "lastNotificationAt": "2026-12-16 10:37:18"
 }
