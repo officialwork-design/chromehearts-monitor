@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2026-12-26 18:09:02",
+  "updatedAt": "2026-12-27 00:56:26",
   "snapshot": {
-    "checkedAt": "2026-12-26 18:09:02",
+    "checkedAt": "2026-12-27 00:56:26",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -58,9 +58,9 @@
     "importantText": [
       "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
     ],
-    "htmlHash": "134bdc94e6c912f05f263855692b4547c570c9708734e76699e4b91e2eeffb12",
+    "htmlHash": "7e27f8a8c5a5382638bacb3bb6ec5bb49df07045bae27dd5ff3dad2aaa8b8a0a",
     "screenshotHash": "074b956935e3b1349e8718707d48eedc4f53895d677f2adf9b7bd18c787146b9",
-    "aggregateHash": "364b744faa233730e4d20554f5628ce59412cf88bb031fc12283f9010d32ed8c"
+    "aggregateHash": "5ba1999e2cc651ea5566844653f7a41aff627dfab3816eeec2d3cfec0de46f20"
   },
   "lastDiff": {
     "hasChanged": true,
@@ -75,9 +75,9 @@
     "removedHeadings": [],
     "addedImportantText": [],
     "removedImportantText": [],
-    "htmlChanged": false,
-    "screenshotChanged": true,
-    "summary": "screenshot changed"
+    "htmlChanged": true,
+    "screenshotChanged": false,
+    "summary": "html changed"
   },
-  "lastNotificationAt": "2026-12-26 18:09:02"
+  "lastNotificationAt": "2026-12-27 00:56:26"
 }
