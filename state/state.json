@@ -1,9 +1,9 @@
 {
   "version": 1,
   "targetUrl": "https://www.chromehearts.com/",
-  "updatedAt": "2027-01-01 19:19:42",
+  "updatedAt": "2027-01-02 03:35:42",
   "snapshot": {
-    "checkedAt": "2027-01-01 19:19:42",
+    "checkedAt": "2027-01-02 03:35:42",
     "title": "Chrome Hearts",
     "url": "https://www.chromehearts.com/",
     "links": [
@@ -56,11 +56,11 @@
       "Authorized Retailers"
     ],
     "importantText": [
-      "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
+      "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2027 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
     ],
-    "htmlHash": "d894981b2c7879b392d9a114838ccd5d8c422f0ef4766df95bb2df8319b12cd6",
-    "screenshotHash": "68e3afaf66c929fed9e682ce310a75d259567bce0fc1955d5757ade600fa21d7",
-    "aggregateHash": "c9aceece7c9b102f67bea95416ea542d72ce08ecaaec79c514a4f621b54202f2"
+    "htmlHash": "24460ecbe1d669ec544149070e62d74b3e418f863c67357e861bbd59693a46ce",
+    "screenshotHash": "0a5540048904d94fb3936725756626fc2bd8cb05a24b4723e47b5b557aa04b6d",
+    "aggregateHash": "95d3d1cd0d432fe2e91fda3f9d38ce89484a0067b1168796a2dd9c441a4bbe34"
   },
   "lastDiff": {
     "hasChanged": true,
@@ -73,11 +73,15 @@
     "removedButtons": [],
     "addedHeadings": [],
     "removedHeadings": [],
-    "addedImportantText": [],
-    "removedImportantText": [],
-    "htmlChanged": false,
+    "addedImportantText": [
+      "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2027 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
+    ],
+    "removedImportantText": [
+      "TERMS CA SUPPLY CHAIN ACT PRIVACY GENERAL CONTACT US © 2026 CHROME HEARTS LLC. ALL RIGHTS RESERVED"
+    ],
+    "htmlChanged": true,
     "screenshotChanged": true,
-    "summary": "screenshot changed"
+    "summary": "texts +1/-1 / html changed / screenshot changed"
   },
-  "lastNotificationAt": "2027-01-01 19:19:42"
+  "lastNotificationAt": "2027-01-02 03:35:42"
 }
